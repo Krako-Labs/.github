@@ -33,14 +33,14 @@ This is our mission, not a claim that every paid app has already been replaced. 
 
 ## Start here
 
-Public source code and current setup documentation. The named products are targets for specific paid workflows, not claims of full product parity.
+Public source code and current setup documentation. Named commercial products identify paid workflows we aim to replace, not market rankings or full product parity. OSS references are comparison projects, not confirmed dependencies or affiliations.
 
 | App | Paid workflows targeted | Scope | Get started |
 | --- | --- | --- | --- |
-| **Reach** | Zapier | AI-directed automation on your own computer | [Install & connect — CLI released; remote developer preview](https://github.com/Krako-Labs/kora-reach) |
-| **KORA** | Portkey, Helicone | Inference routing, caching and control | [Quick start — research alpha](https://github.com/Krako-Labs/KORA) |
-| **Doctor** | LangSmith, Helicone | Agent execution diagnosis and cost inspection | [Try the demo — released local CLI](https://github.com/Krako-Labs/kora-doctor) |
-| **AgentGate** | Braintrust | Executable task verification and deterministic evaluation | [Run an example — public source CLI](https://github.com/Krako-Labs/kora-agentgate) |
+| **Reach** | Zapier · Make · TeamViewer — **OSS:** RustDesk · Node-RED | AI-directed automation on your own computer | [Install & connect — CLI released; remote developer preview](https://github.com/Krako-Labs/kora-reach) |
+| **KORA** | Portkey · Helicone — **OSS:** LiteLLM | Inference routing, caching and control | [Quick start — research alpha](https://github.com/Krako-Labs/KORA) |
+| **Doctor** | LangSmith · Datadog Agent Observability · Helicone — **OSS:** Langfuse | Agent execution diagnosis and cost inspection | [Try the demo — released local CLI](https://github.com/Krako-Labs/kora-doctor) |
+| **AgentGate** | Braintrust · LangSmith — **OSS:** Promptfoo | Executable task verification and deterministic evaluation | [Run an example — public source CLI](https://github.com/Krako-Labs/kora-agentgate) |
 
 Reach's local CLI is released. Remote control is a separate developer preview. Check each app for exact requirements and compatibility.
 
@@ -48,20 +48,20 @@ Reach's local CLI is released. Remote control is a separate developer preview. C
 
 ## SaaS replacement catalog
 
-Candidates and work in progress, not released downloads or full feature-parity claims.
+Candidates and work in progress, not released downloads or full feature-parity claims. OSS references are comparison projects.
 
 | App | Replacement target | Workflow |
 | --- | --- | --- |
-| **Files** | Dazzi | AI file search and document understanding |
-| **Share** | DocSend | Document sharing, access controls and engagement tracking |
-| **Watch** | ScreenApp, Eightify | Video and audio transcription, search and understanding |
-| **Meetings** | Fireflies.ai, Otter.ai | Meeting transcription, notes and action items |
-| **Mail** | Fastmail | User-controlled email hosting |
-| **Memory** | Mem0 Cloud | Persistent agent memory and project context |
-| **Sentinel** | Microsoft Security Copilot | AI-assisted security event analysis and controlled response |
-| **Studio** | Gamma, Descript | Slides, narration and video production |
-| **Design** | Canva Pro, Figma | AI-assisted design and reusable assets |
-| **Social** | Buffer, Hootsuite | Content planning, distribution and performance review |
+| **Files** | Glean · Microsoft 365 Copilot (Search) · Dazzi — **OSS:** AnythingLLM · AutoRAG | AI file search and document understanding |
+| **Share** | DocSend · Dropbox Business · PandaDoc — **OSS:** Papermark | Document sharing, access controls and engagement tracking |
+| **Watch** | Descript · Notta · Eightify · ScreenApp — **OSS:** whisper.cpp | Video and audio transcription, search and understanding |
+| **Meetings** | Otter.ai · Fireflies.ai · Granola — **OSS:** Meetily | Meeting transcription, notes and action items |
+| **Mail** | Google Workspace (Gmail) · Microsoft Exchange Online · Fastmail — **OSS:** Docker Mailserver · mailcow | User-controlled email hosting |
+| **Memory** | Mem0 Cloud · Zep — **OSS:** Mem0 · Graphiti | Persistent agent memory and project context |
+| **Sentinel** | Microsoft Security Copilot · CrowdStrike Charlotte AI — **OSS:** Wazuh | AI-assisted security event analysis and controlled response |
+| **Studio** | Gamma · Microsoft PowerPoint · Descript — **OSS:** LibreOffice Impress · Kdenlive | Slides, narration and video production |
+| **Design** | Canva Pro · Figma · Adobe Express Premium — **OSS:** Penpot | AI-assisted design and reusable assets |
+| **Social** | Hootsuite · Buffer · Sprout Social — **OSS:** Postiz | Content planning, distribution and performance review |
 
 <br />
 

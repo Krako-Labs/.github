@@ -1,85 +1,96 @@
 <div align="center">
   <a href="https://krako.xyz/"><img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/krako-logo-vertical.png" alt="KRAKO" width="132" /></a>
-
-  <h1>Stop paying for software.</h1>
-  <p><strong>Your frontier AI subscription is all you need for the work KRAKO apps support.</strong></p>
+  <h1>Let Software Be Free.</h1>
+  <p><strong>No more subscription bullshit. No more paid apps.</strong></p>
+  <p>Your frontier AI subscription is all you need.</p>
   <p>One Intelligence. Many Arms.</p>
-  <p>Free · Open source · Local first</p>
-  <p><a href="https://krako.xyz/">Website</a> · <a href="#start-here">Start here</a> · <a href="#app-roadmap">App roadmap</a> · <a href="#our-commitment">Our commitment</a> · <a href="https://x.com/Krako_cloud">Updates</a></p>
+  <p><a href="https://krako.xyz/">Website</a> · <a href="#the-manifesto">Manifesto</a> · <a href="#start-here">Apps</a> · <a href="#join-the-movement">Contribute</a></p>
 </div>
 
 <br />
 
-## The Frontier AI-Native App Suite
+## The movement
 
-You already pay for powerful AI. Why pay again for software that uses the same intelligence?
+We are building free, open-source alternatives to paid software for the AI you already use. Use your own devices. Tell your AI what you want. Get the work done.
 
-KRAKO is building a suite of independent, open-source apps for the frontier AI you already use. Our target ecosystem is ChatGPT, Claude, Gemini and Grok, through their supported integration paths. Each app handles specific work; your AI remains the primary interface.
+This is our mission, not a claim that every paid app has already been replaced. Supported integrations and existing AI plan limits vary by app.
 
-**No KRAKO subscription. No mandatory separate model API bill.** Existing AI plan limits and provider-specific compatibility still apply. We do not automatically switch to paid inference when an included allowance runs out.
+<br />
+
+## The manifesto
+
+**Software should set us free.** Software was meant to make our lives easier. Somewhere along the way, too much of it became another monthly bill. We pay to read, write, share, search, organize and automate work on computers we already own.
+
+**AI changes the equation.** If your AI can understand what you want and use the right tools to do it, you should not need a new subscription for every task. We want the intelligence you already pay for to work with software you can use for free.
+
+**Replace, don't reinvent.** We start with paid workflows that people already need. We reuse proven open-source technology, make it easier to use, and release working alternatives. No freemium traps. No required KRAKO subscription.
+
+**Own your digital life.** Keep your files and choose where your software runs. Use your own computer, your own server, or resources shared by people you trust. We build tools for independence, not a new cloud you have to rent.
+
+**Build it together.** Anyone can propose a paid app to replace. Anyone can help build, improve or maintain the free alternative. Our goal is not another software empire. It is a world with fewer reasons to rent software.
 
 <br />
 
 ## Start here
 
-These projects have public source code today. Check each repository for supported platforms, installation steps, license and release status.
+Public source code and current setup documentation:
 
-| App | What it does | Start |
+| App | Purpose | Get started |
 | --- | --- | --- |
-| **KORA** | Route and verify AI workloads; reduce unnecessary model calls | [Source & quick start](https://github.com/Krako-Labs/KORA) |
-| **Reach** | Connect approved computer tasks to your AI | [CLI & developer preview](https://github.com/Krako-Labs/kora-reach) |
-| **Doctor** | Inspect evidence of potentially wasted agent execution | [Local CLI](https://github.com/Krako-Labs/kora-doctor) |
-| **AgentGate** | Verify an agent's completion claims using executable checks | [Source & CLI](https://github.com/Krako-Labs/kora-agentgate) |
+| **Reach** | Connect approved computer tasks to your AI. Start with the local CLI and follow the remote setup guide when applicable. | [Install & connect](https://github.com/Krako-Labs/kora-reach) — CLI released · remote developer preview |
+| **KORA** | Route and verify AI work before spending more inference. | [Quick start](https://github.com/Krako-Labs/KORA) — Public source · research alpha |
+| **Doctor** | Inspect evidence of potentially wasted agent execution. | [Try the demo](https://github.com/Krako-Labs/kora-doctor) — Released local CLI |
+| **AgentGate** | Verify agent completion with executable checks. | [Run an example](https://github.com/Krako-Labs/kora-agentgate) — Public source · CLI |
 
-Reach's public CLI and remote-control preview are distinct. Frontier provider support is validated per app, not promised for all four providers today.
+Reach's local CLI is released. Remote control is a separate developer preview. Check each app for exact requirements and compatibility.
 
 <br />
 
-## App roadmap
+## Replacement roadmap
 
-More independent apps are intended to join the suite. The following are roadmap entries, not download links or availability claims.
+Candidates and work in progress, not released downloads.
 
-| App | Purpose |
+| App | Workflow |
 | --- | --- |
-| **Files** | Find, understand and organize your local files through your AI |
-| **Memory** | Keep project knowledge, decisions and working context |
-| **Sentinel** | Inspect and respond to security events with controlled permissions |
-| **Studio** | Create and edit media with AI-directed local tools |
-| **Watch** | Understand video and audio using available local processing |
-| **Design** | Turn design requests into reusable assets and layouts |
-| **Social** | Manage content and distribution workflows |
+| **Files** | Local file search and document understanding. |
+| **Share** | Self-hosted document sharing and access controls. |
+| **Watch** | Video and audio understanding. |
+| **Meetings** | Transcription and meeting notes. |
+| **Mail** | User-controlled email hosting. |
+| **Memory** | Your knowledge and project context. |
+| **Sentinel** | Security monitoring and controlled responses. |
+| **Studio** | AI-directed media creation. |
+| **Design** | Design and asset creation. |
+| **Social** | Content and distribution workflows. |
 
 <br />
 
 ## Our commitment
 
-- **Free & open source:** every app released as part of this suite is intended to have an OSI-approved license and a usable public source distribution.
-- **Frontier AI first:** use an existing supported AI subscription for reasoning when possible; do not require a second AI subscription.
-- **Local first:** search, process and execute on the user's own device where practical.
-- **User control:** explicit permissions, transparent results and no surprise charges.
-- **Independent apps:** install only the capabilities you need. No required monolithic platform.
+- **Free, not freemium.** No mandatory KRAKO subscription, separate model API charge or automatic paid fallback.
+- **Open source.** Released apps use appropriate open-source licenses. Respect each project's license.
+- **Your AI, your devices.** Supported frontier integrations; user-controlled execution and permissions.
+- **No required middleman.** User-owned or directly shared resources, not a mandatory KRAKO cloud or marketplace.
+- **Independent apps.** Install what you need.
 
-This commitment applies to the app suite; it does not imply that private operational records, credentials or unreleased research are public. Provider services remain subject to their own terms and quotas.
+Real hardware, electricity, optional external services and AI plan limits still exist. Private operational records and unreleased work are not public releases.
 
 <br />
 
-## Research & earlier work
+## Our roots
 
-KRAKO's earlier work on AI execution and distributed computing remains available:
-
-- [KORA research and reproducible examples](https://github.com/Krako-Labs/KORA)
-- [Krako 2.0 — distributed inference exploration](https://github.com/Krako-Labs/Krako-2.0)
+[Krako 2.0](https://github.com/Krako-Labs/Krako-2.0) explored distributed AI inference. [KORA](https://github.com/Krako-Labs/KORA) explores execution control. We build on these ideas to give users more control over their software and computing resources.
 
 <br />
 
 ## Join the movement
 
-Which software subscription would you cancel if your existing AI could do the same work?
+**Which subscription should we kill next?**
 
-Explore the apps above, star the projects you find useful, and share a reproducible workflow or issue in the relevant repository.
+Propose a real workflow, improve an app, document a setup or help maintain a project. Start with the relevant public repository, or [send a replacement proposal](mailto:info@krako.xyz?subject=KRAKO%20replacement%20proposal).
 
 [Website](https://krako.xyz/) · [GitHub](https://github.com/Krako-Labs) · [X](https://x.com/Krako_cloud)
 
 <br />
 
-**Subscribe to intelligence, not software.**
+**Suggest it. Build it. Free it.**

@@ -33,35 +33,35 @@ This is our mission, not a claim that every paid app has already been replaced. 
 
 ## Start here
 
-Public source code and current setup documentation:
+Public source code and current setup documentation. The named products are targets for specific paid workflows, not claims of full product parity.
 
-| App | Purpose | Get started |
-| --- | --- | --- |
-| **Reach** | Connect approved computer tasks to your AI. Start with the local CLI and follow the remote setup guide when applicable. | [Install & connect](https://github.com/Krako-Labs/kora-reach) — CLI released · remote developer preview |
-| **KORA** | Route and verify AI work before spending more inference. | [Quick start](https://github.com/Krako-Labs/KORA) — Public source · research alpha |
-| **Doctor** | Inspect evidence of potentially wasted agent execution. | [Try the demo](https://github.com/Krako-Labs/kora-doctor) — Released local CLI |
-| **AgentGate** | Verify agent completion with executable checks. | [Run an example](https://github.com/Krako-Labs/kora-agentgate) — Public source · CLI |
+| App | Paid workflows targeted | Scope | Get started |
+| --- | --- | --- | --- |
+| **Reach** | Zapier | AI-directed automation on your own computer | [Install & connect — CLI released; remote developer preview](https://github.com/Krako-Labs/kora-reach) |
+| **KORA** | Portkey, Helicone | Inference routing, caching and control | [Quick start — research alpha](https://github.com/Krako-Labs/KORA) |
+| **Doctor** | LangSmith, Helicone | Agent execution diagnosis and cost inspection | [Try the demo — released local CLI](https://github.com/Krako-Labs/kora-doctor) |
+| **AgentGate** | Braintrust | Executable task verification and deterministic evaluation | [Run an example — public source CLI](https://github.com/Krako-Labs/kora-agentgate) |
 
 Reach's local CLI is released. Remote control is a separate developer preview. Check each app for exact requirements and compatibility.
 
 <br />
 
-## Replacement roadmap
+## SaaS replacement catalog
 
-Candidates and work in progress, not released downloads.
+Candidates and work in progress, not released downloads or full feature-parity claims.
 
-| App | Workflow |
-| --- | --- |
-| **Files** | Local file search and document understanding. |
-| **Share** | Self-hosted document sharing and access controls. |
-| **Watch** | Video and audio understanding. |
-| **Meetings** | Transcription and meeting notes. |
-| **Mail** | User-controlled email hosting. |
-| **Memory** | Your knowledge and project context. |
-| **Sentinel** | Security monitoring and controlled responses. |
-| **Studio** | AI-directed media creation. |
-| **Design** | Design and asset creation. |
-| **Social** | Content and distribution workflows. |
+| App | Replacement target | Workflow |
+| --- | --- | --- |
+| **Files** | Dazzi | AI file search and document understanding |
+| **Share** | DocSend | Document sharing, access controls and engagement tracking |
+| **Watch** | ScreenApp, Eightify | Video and audio transcription, search and understanding |
+| **Meetings** | Fireflies.ai, Otter.ai | Meeting transcription, notes and action items |
+| **Mail** | Fastmail | User-controlled email hosting |
+| **Memory** | Mem0 Cloud | Persistent agent memory and project context |
+| **Sentinel** | Microsoft Security Copilot | AI-assisted security event analysis and controlled response |
+| **Studio** | Gamma, Descript | Slides, narration and video production |
+| **Design** | Canva Pro, Figma | AI-assisted design and reusable assets |
+| **Social** | Buffer, Hootsuite | Content planning, distribution and performance review |
 
 <br />
 

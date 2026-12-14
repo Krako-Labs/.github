@@ -1,88 +1,85 @@
 <div align="center">
-  <a href="https://krako.xyz/">
-    <img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/krako-ocean-hero.jpg" alt="Krako Labs — Less Inference. More Execution. Open-source tools for intelligent AI execution." width="100%" />
-  </a>
+  <a href="https://krako.xyz/"><img src="./assets/krako-logo-vertical.png" alt="KRAKO" width="132" /></a>
+
+  <h1>Stop paying for software.</h1>
+  <p><strong>Your frontier AI subscription is all you need for the work KRAKO apps support.</strong></p>
+  <p>One Intelligence. Many Arms.</p>
+  <p>Free · Open source · Local first</p>
+  <p><a href="https://krako.xyz/">Website</a> · <a href="#start-here">Start here</a> · <a href="#app-roadmap">App roadmap</a> · <a href="#our-commitment">Our commitment</a> · <a href="https://x.com/Krako_cloud">Updates</a></p>
 </div>
 
 <br />
 
-<div align="center">
-  <strong>Structure first. Inference second.</strong>
+## The Frontier AI-Native App Suite
 
-  <p>We build open-source tools that help AI systems do useful work with less unnecessary inference, clearer execution control, and verifiable outcomes.</p>
+You already pay for powerful AI. Why pay again for software that uses the same intelligence?
 
-  <a href="https://krako.xyz/">Website</a> &nbsp;·&nbsp; <a href="https://github.com/Krako-Labs/KORA">KORA</a> &nbsp;·&nbsp; <a href="https://arxiv.org/abs/2610.35869">Research paper</a> &nbsp;·&nbsp; <a href="https://x.com/Krako_cloud">X / Updates</a>
-</div>
+KRAKO is building a suite of independent, open-source apps for the frontier AI you already use. Our target ecosystem is ChatGPT, Claude, Gemini and Grok, through their supported integration paths. Each app handles specific work; your AI remains the primary interface.
 
-<br />
-
-## Explore
-
-- [Featured projects](#featured-projects) — open-source tools you can inspect and try
-- [Research](#research) — the KORA paper, evidence, and boundaries
-- [Get started](#get-started) — an example you can run locally
-- [Connect](#connect) — community and website
+**No KRAKO subscription. No mandatory separate model API bill.** Existing AI plan limits and provider-specific compatibility still apply. We do not automatically switch to paid inference when an included allowance runs out.
 
 <br />
 
-## Featured Projects
+## Start here
 
-Build with the tools that fit your workload. Each project has its own setup, scope, and documentation.
+These projects have public source code today. Check each repository for supported platforms, installation steps, license and release status.
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/Krako-Labs/KORA"><img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/card-kora.png" alt="KORA — AI execution control and workload routing" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Krako-Labs/kora-doctor"><img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/card-doctor.png" alt="KORA Doctor — find wasted work in AI agent runs" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Krako-Labs/kora-reach"><img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/card-reach.png" alt="KORA Reach — local-first computer and agent automation" width="100%" /></a></td>
-    <td><a href="https://github.com/Krako-Labs/kora-agentgate"><img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/card-agentgate.png" alt="AgentGate — verify completion with executable checks" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Krako-Labs/Krako-2.0"><img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/card-krako2.png" alt="Krako-2.0 — distributed AI compute exploration" width="100%" /></a></td>
-    <td><a href="https://arxiv.org/abs/2610.35869"><img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/card-paper.png" alt="Read the KORA research paper on arXiv" width="100%" /></a></td>
-  </tr>
-</table>
+| App | What it does | Start |
+| --- | --- | --- |
+| **KORA** | Route and verify AI workloads; reduce unnecessary model calls | [Source & quick start](https://github.com/Krako-Labs/KORA) |
+| **Reach** | Connect approved computer tasks to your AI | [CLI & developer preview](https://github.com/Krako-Labs/kora-reach) |
+| **Doctor** | Inspect evidence of potentially wasted agent execution | [Local CLI](https://github.com/Krako-Labs/kora-doctor) |
+| **AgentGate** | Verify an agent's completion claims using executable checks | [Source & CLI](https://github.com/Krako-Labs/kora-agentgate) |
+
+Reach's public CLI and remote-control preview are distinct. Frontier provider support is validated per app, not promised for all four providers today.
 
 <br />
 
-## Research
+## App roadmap
 
-### KORA: Deterministic-First Execution Control for AI Workloads
+More independent apps are intended to join the suite. The following are roadmap entries, not download links or availability claims.
 
-**Albert Heekwan Kim** · **arXiv:2610.35869** · [Read the paper](https://arxiv.org/abs/2610.35869) · [PDF](https://arxiv.org/pdf/2610.35869) · [Source code](https://github.com/Krako-Labs/KORA)
-
-The paper describes KORA's deterministic-first execution-control architecture: route structured or directly verifiable work before requesting model inference, validate outcomes, and escalate when required.
-
-In a **reproducible 100-task deterministic-heavy simulated benchmark**, KORA-controlled execution avoided **80 of 100 simulated model invocations** relative to a naive direct baseline. This is a bounded benchmark result, **not evidence of production savings, real API-cost reduction, universal quality improvement, or broad workload representativeness**.
-
-<a href="https://arxiv.org/abs/2610.35869"><img src="https://img.shields.io/badge/arXiv-2610.35869-B31B1B?style=flat-square" alt="arXiv 2610.35869" /></a> <a href="https://github.com/Krako-Labs/KORA"><img src="https://img.shields.io/badge/Code-KORA-44CFC5?style=flat-square&logo=github&logoColor=white" alt="KORA code" /></a>
-
-<br />
-
-## Get Started
-
-Try a local KORA workload inspection example. The example requires Python 3.10+ and does **not** need an API key or model download.
-
-```bash
-git clone https://github.com/Krako-Labs/KORA.git
-cd KORA
-python3 -m venv .venv
-source .venv/bin/activate
-python3 -m pip install -e .
-python3 -m kora doctor examples/kora_doctor/customer_support_workload.json
-```
-
-[Full setup and limitations](https://github.com/Krako-Labs/KORA#quick-start) · [Standalone KORA Doctor](https://github.com/Krako-Labs/kora-doctor#quick-start)
+| App | Purpose |
+| --- | --- |
+| **Files** | Find, understand and organize your local files through your AI |
+| **Memory** | Keep project knowledge, decisions and working context |
+| **Sentinel** | Inspect and respond to security events with controlled permissions |
+| **Studio** | Create and edit media with AI-directed local tools |
+| **Watch** | Understand video and audio using available local processing |
+| **Design** | Turn design requests into reusable assets and layouts |
+| **Social** | Manage content and distribution workflows |
 
 <br />
 
-## Connect
+## Our commitment
 
-<div align="center">
-  <a href="https://krako.xyz/">krako.xyz</a> &nbsp;·&nbsp; <a href="https://x.com/Krako_cloud">@Krako_cloud</a> &nbsp;·&nbsp; <a href="https://github.com/Krako-Labs">GitHub</a>
-</div>
+- **Free & open source:** every app released as part of this suite is intended to have an OSI-approved license and a usable public source distribution.
+- **Frontier AI first:** use an existing supported AI subscription for reasoning when possible; do not require a second AI subscription.
+- **Local first:** search, process and execute on the user's own device where practical.
+- **User control:** explicit permissions, transparent results and no surprise charges.
+- **Independent apps:** install only the capabilities you need. No required monolithic platform.
+
+This commitment applies to the app suite; it does not imply that private operational records, credentials or unreleased research are public. Provider services remain subject to their own terms and quotas.
 
 <br />
 
-<div align="center"><a href="https://krako.xyz/"><img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/krako-logo-vertical.png" alt="Krako Labs octopus mark" width="108" /></a></div>
+## Research & earlier work
+
+KRAKO's earlier work on AI execution and distributed computing remains available:
+
+- [KORA research and reproducible examples](https://github.com/Krako-Labs/KORA)
+- [Krako 2.0 — distributed inference exploration](https://github.com/Krako-Labs/Krako-2.0)
+
+<br />
+
+## Join the movement
+
+Which software subscription would you cancel if your existing AI could do the same work?
+
+Explore the apps above, star the projects you find useful, and share a reproducible workflow or issue in the relevant repository.
+
+[Website](https://krako.xyz/) · [GitHub](https://github.com/Krako-Labs) · [X](https://x.com/Krako_cloud)
+
+<br />
+
+**Subscribe to intelligence, not software.**

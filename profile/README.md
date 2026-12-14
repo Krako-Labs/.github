@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://krako.xyz/"><img src="./assets/krako-logo-vertical.png" alt="KRAKO" width="132" /></a>
+  <a href="https://krako.xyz/"><img src="https://raw.githubusercontent.com/Krako-Labs/.github/main/profile/assets/krako-logo-vertical.png" alt="KRAKO" width="132" /></a>
 
   <h1>Stop paying for software.</h1>
   <p><strong>Your frontier AI subscription is all you need for the work KRAKO apps support.</strong></p>
